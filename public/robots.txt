@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://candle-mosaic-4b64c590.zappy5.app/sitemap.xml
